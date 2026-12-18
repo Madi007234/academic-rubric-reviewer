@@ -1,14 +1,6 @@
-<p align="center"><img src="docs/cover.svg" alt="Academic Rubric Reviewer project banner" width="1080"></p>
-
-<p align="center">
- <a href="#quick-start">Quick start</a> · <a href="docs/example-report.md">Example report</a> · <a href="#tests">Tests</a> · <a href="LICENSE">MIT license</a>
-</p>
-
 # Academic Rubric Reviewer
 
-**Review the evidence before you submit.** A rubric is more useful as a checklist than as a final score. Review which criteria terms are visible in the draft and use missing matches as revision prompts.
-
-> **At a glance:** Academic workflow · Node.js 22+ · zero npm dependencies · local browser UI, JSON API and CLI.
+Check which parts of your draft mention the terms in your rubric. The report shows matching lines so you know where to look during revision. It does not grade your work. The app runs locally and has no npm dependencies.
 
 ## Quick start
 
@@ -68,15 +60,15 @@ If terms are omitted, words from the title are used. The report lists matched an
 
 ## What the output looks like
 
-The example flags missing ethics and reference keywords. It reports 44.44% weighted term coverage and points directly to the lines with matching terms. Open the [report walkthrough](docs/example-report.md) or compare the [sample input](examples/input.json) and [raw output](examples/report.json). From the browser, **Export JSON** saves the current result.
+In the example, two criteria have matching terms. The report identifies those lines and flags the missing terms under ethics and references. Open the [report walkthrough](docs/example-report.md) or compare the [sample input](examples/input.json) and [raw output](examples/report.json). From the browser, **Export JSON** saves the current result.
 
 ## Optional local AI explanation
 
-The base report is deterministic and does not use a model. For a separate explanation, run Ollama locally, set `ATLAS_OLLAMA_MODEL` to a model you already installed, and restart the app. Then select **Explain with local Ollama** after running a report. The explanation is separate from the findings, and verify suggestions before relying on them.
+You do not need Ollama to run a report. If you want a second look at the results, start Ollama on your computer, set `ATLAS_OLLAMA_MODEL` to the name of an installed model, and restart the app. Run your report, then select **Explain with local Ollama**. Check its suggestions against the report.
 
 ## Boundaries and data
 
-Matching is lexical, not semantic grading. A missing phrase is not proof a requirement was missed. The tool does not write submissions or predict grades. The Node server listens only on loopback. Reports are not automatically uploaded; labeled optional connectors are the exception and use only the inputs noted in the interface.
+The tool checks words, not the quality of your argument. A missing word does not necessarily mean a missing idea. The tool does not write submissions or predict grades. The Node server listens only on loopback. The app does not upload reports.
 
 ## Tests
 
@@ -85,7 +77,7 @@ npm test
 npm run test:coverage
 ```
 
-Tests cover the bundled report, invalid input, the CLI, browser assets, and the local API. Integration tests for optional providers use mocked responses; no credentials or outbound provider action are required. GitHub Actions runs on Windows and Linux with Node.js 22 and 24.
+Tests cover the bundled report, invalid input, the CLI, browser assets, and the local API. The provider tests use mock data and do not need credentials or a network connection. GitHub Actions runs on Windows and Linux with Node.js 22 and 24.
 
 | Path | Purpose |
 |:--|:--|

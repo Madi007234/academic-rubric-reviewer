@@ -10,7 +10,7 @@
 | Present | 2 |
 | Weighted term coverage (%) | 44.44 |
 
-## Findings
+## What to look at
 
 | Finding | Status | Detail |
 |:--|:--|:--|
@@ -19,7 +19,7 @@
 | Ethical limitations | `missing` | No matching terms. Missing terms: ethical, limitations. Weight: 4. |
 | References | `missing` | No matching terms. Missing terms: references. Weight: 1. |
 
-## Matched draft excerpts
+## Where the terms appear
 
 - **Methodology · line 2:** The methodology applies the same accuracy metrics to face and fingerprint datasets.
 - **Accuracy and accuracy reporting · line 2:** The methodology applies the same accuracy metrics to face and fingerprint datasets.
