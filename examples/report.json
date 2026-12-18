@@ -1,0 +1,30 @@
+{
+  "headline": "Rubric coverage",
+  "metrics": {
+    "Criteria": 4,
+    "Present": 2
+  },
+  "findings": [
+    {
+      "title": "Methodology",
+      "detail": "Terms found: methodology",
+      "status": "present"
+    },
+    {
+      "title": "Accuracy metrics",
+      "detail": "Terms found: accuracy, metrics",
+      "status": "present"
+    },
+    {
+      "title": "Ethical limitations",
+      "detail": "No matching terms.",
+      "status": "missing"
+    },
+    {
+      "title": "References",
+      "detail": "No matching terms.",
+      "status": "missing"
+    }
+  ],
+  "note": "Term matching is a first pass only. Review formatting, argument quality and each requirement in context."
+}
