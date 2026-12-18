@@ -2,29 +2,77 @@
   "headline": "Rubric coverage",
   "metrics": {
     "Criteria": 4,
-    "Present": 2
+    "Present": 2,
+    "Weighted term coverage (%)": 44.44
   },
   "findings": [
     {
       "title": "Methodology",
-      "detail": "Terms found: methodology",
-      "status": "present"
+      "detail": "Terms found: methodology. Weight: 1.",
+      "status": "present",
+      "weight": 1,
+      "matchRatio": 1,
+      "matchedTerms": [
+        "methodology"
+      ],
+      "missingTerms": [],
+      "evidence": [
+        {
+          "line": 2,
+          "text": "The methodology applies the same accuracy metrics to face and fingerprint datasets.",
+          "terms": [
+            "methodology"
+          ]
+        }
+      ]
     },
     {
-      "title": "Accuracy metrics",
-      "detail": "Terms found: accuracy, metrics",
-      "status": "present"
+      "title": "Accuracy and accuracy reporting",
+      "detail": "Terms found: accuracy, metrics. Weight: 3.",
+      "status": "present",
+      "weight": 3,
+      "matchRatio": 1,
+      "matchedTerms": [
+        "accuracy",
+        "metrics"
+      ],
+      "missingTerms": [],
+      "evidence": [
+        {
+          "line": 2,
+          "text": "The methodology applies the same accuracy metrics to face and fingerprint datasets.",
+          "terms": [
+            "accuracy",
+            "metrics"
+          ]
+        }
+      ]
     },
     {
       "title": "Ethical limitations",
-      "detail": "No matching terms.",
-      "status": "missing"
+      "detail": "No matching terms. Missing terms: ethical, limitations. Weight: 4.",
+      "status": "missing",
+      "weight": 4,
+      "matchRatio": 0,
+      "matchedTerms": [],
+      "missingTerms": [
+        "ethical",
+        "limitations"
+      ],
+      "evidence": []
     },
     {
       "title": "References",
-      "detail": "No matching terms.",
-      "status": "missing"
+      "detail": "No matching terms. Missing terms: references. Weight: 1.",
+      "status": "missing",
+      "weight": 1,
+      "matchRatio": 0,
+      "matchedTerms": [],
+      "missingTerms": [
+        "references"
+      ],
+      "evidence": []
     }
   ],
-  "note": "Term matching is a first pass only. Review formatting, argument quality and each requirement in context."
+  "note": "Term coverage is not a grade or proof that a criterion is satisfied. Lines are evidence for your review, so verify the argument, formatting and context yourself."
 }

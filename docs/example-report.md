@@ -8,14 +8,20 @@
 |:--|--:|
 | Criteria | 4 |
 | Present | 2 |
+| Weighted term coverage (%) | 44.44 |
 
 ## Findings
 
 | Finding | Status | Detail |
 |:--|:--|:--|
-| Methodology | `present` | Terms found: methodology |
-| Accuracy metrics | `present` | Terms found: accuracy, metrics |
-| Ethical limitations | `missing` | No matching terms. |
-| References | `missing` | No matching terms. |
+| Methodology | `present` | Terms found: methodology. Weight: 1. |
+| Accuracy and accuracy reporting | `present` | Terms found: accuracy, metrics. Weight: 3. |
+| Ethical limitations | `missing` | No matching terms. Missing terms: ethical, limitations. Weight: 4. |
+| References | `missing` | No matching terms. Missing terms: references. Weight: 1. |
 
-> Term matching is a first pass only. Review formatting, argument quality and each requirement in context.
+## Matched draft excerpts
+
+- **Methodology · line 2:** The methodology applies the same accuracy metrics to face and fingerprint datasets.
+- **Accuracy and accuracy reporting · line 2:** The methodology applies the same accuracy metrics to face and fingerprint datasets.
+
+> Term coverage is not a grade or proof that a criterion is satisfied. Lines are evidence for your review, so verify the argument, formatting and context yourself.

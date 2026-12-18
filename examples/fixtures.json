@@ -1,10 +1,24 @@
 {
   "rubric": {
-    "draft": "This study compares template protection methods. The methodology applies the same accuracy metrics to face and fingerprint datasets. Results are reported in Table 1.",
+    "draft": "This study compares template protection methods.\nThe methodology applies the same accuracy metrics to face and fingerprint datasets.\nResults are reported in Table 1.",
     "criteria": [
       "Methodology",
-      "Accuracy metrics",
-      "Ethical limitations",
+      {
+        "title": "Accuracy and accuracy reporting",
+        "terms": [
+          "accuracy",
+          "metrics"
+        ],
+        "weight": 3
+      },
+      {
+        "title": "Ethical limitations",
+        "terms": [
+          "ethical",
+          "limitations"
+        ],
+        "weight": 4
+      },
       "References"
     ]
   }

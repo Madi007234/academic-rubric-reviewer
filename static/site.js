@@ -28,7 +28,13 @@ function resultCard(report){
  Object.entries(report.metrics).forEach(([k,v])=>metrics.append(elem('span',k+' · '+v)));output.append(metrics)
  for(const f of report.findings){
   const row=elem('div',undefined,'row');row.append(elem('strong',f.title),elem('small',f.status))
-  const n=elem('div',undefined,'finding');n.append(row,elem('p',f.detail));output.append(n)
+  const n=elem('div',undefined,'finding');n.append(row,elem('p',f.detail))
+  if(f.evidence?.length){
+   const list=elem('ul')
+   for(const item of f.evidence)list.append(elem('li','Line '+item.line+': '+item.text))
+   n.append(list)
+  }
+  output.append(n)
  }
  if(report.revision!==undefined)output.append(elem('h3','Suggested revision'),elem('p',report.revision,'explanation'))
  if(report.related?.length)output.append(elem('h3','Related supplied sources'),elem('p',report.related.map(x=>x.title+' ('+x.hits+' terms)').join(' · ')))
